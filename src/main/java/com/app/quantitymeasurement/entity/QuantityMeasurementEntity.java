@@ -1,6 +1,9 @@
-package com.bridgelabz;
+package com.app.quantitymeasurement.entity;
 
+
+import com.app.quantitymeasurement.unit.IMeasurable;
 import java.io.Serializable;
+import java.time.LocalDateTime;
 import java.util.Objects;
 
 // uc15: n-tier architecture refactoring
@@ -9,6 +12,7 @@ public class QuantityMeasurementEntity implements Serializable {
 
     private static final long serialVersionUID = 1L;
 
+    public Long id;
     public double thisValue;
     public String thisUnit;
     public String thisMeasurementType;
@@ -27,6 +31,37 @@ public class QuantityMeasurementEntity implements Serializable {
 
     public boolean isError;
     public String errorMessage;
+    public LocalDateTime createdAt;
+    public LocalDateTime updatedAt;
+
+    // Required by persistence frameworks and database row mapping
+    public QuantityMeasurementEntity() {
+    }
+
+    // Reconstructs an operation row read from the database
+    public QuantityMeasurementEntity(
+            double thisValue, String thisUnit, String thisMeasurementType,
+            Double thatValue, String thatUnit, String thatMeasurementType,
+            String operation, Double resultValue, String resultUnit,
+            String resultMeasurementType, String resultString,
+            boolean isError, String errorMessage,
+            LocalDateTime createdAt, LocalDateTime updatedAt) {
+        this.thisValue = thisValue;
+        this.thisUnit = thisUnit;
+        this.thisMeasurementType = thisMeasurementType;
+        this.thatValue = thatValue == null ? 0.0 : thatValue;
+        this.thatUnit = thatUnit;
+        this.thatMeasurementType = thatMeasurementType;
+        this.operation = operation;
+        this.resultValue = resultValue == null ? 0.0 : resultValue;
+        this.resultUnit = resultUnit;
+        this.resultMeasurementType = resultMeasurementType;
+        this.resultString = resultString;
+        this.isError = isError;
+        this.errorMessage = errorMessage;
+        this.createdAt = createdAt;
+        this.updatedAt = updatedAt;
+    }
 
     // Initializes an entity for a single-operand operation
     public QuantityMeasurementEntity(

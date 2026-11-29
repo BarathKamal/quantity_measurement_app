@@ -1,4 +1,5 @@
-package com.bridgelabz;
+package com.app.quantitymeasurement.unit;
+
 
 // uc10: generic quantity class with unit interface
 public interface IMeasurable {

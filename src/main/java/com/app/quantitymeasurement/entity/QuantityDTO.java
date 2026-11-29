@@ -1,5 +1,10 @@
-package com.bridgelabz;
+package com.app.quantitymeasurement.entity;
 
+
+import com.app.quantitymeasurement.unit.LengthUnit;
+import com.app.quantitymeasurement.unit.TemperatureUnit;
+import com.app.quantitymeasurement.unit.VolumeUnit;
+import com.app.quantitymeasurement.unit.WeightUnit;
 // uc15: n-tier architecture refactoring
 
 public class QuantityDTO {

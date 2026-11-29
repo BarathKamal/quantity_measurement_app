@@ -1,18 +1,18 @@
-package com.bridgelabz;
+package com.app.quantitymeasurement.unit;
 
-// uc10: generic quantity class with unit interface
-public enum WeightUnit implements IMeasurable {
 
-    MILLIGRAM(0.001),
-    GRAM(1.0),
-    KILOGRAM(1000.0),
-    POUND(453.592),
-    TONNE(1000000.0);
+// uc11: volume measurement equality, conversion, and addition
+
+public enum VolumeUnit implements IMeasurable {
+
+    LITRE(1.0),
+    MILLILITRE(0.001),
+    GALLON(3.78541);
 
     private final double conversionFactor;
 
-    // Initializes the conversion factor relative to grams
-    WeightUnit(double conversionFactor) {
+    // Initializes the conversion factor relative to litres
+    VolumeUnit(double conversionFactor) {
         this.conversionFactor = conversionFactor;
     }
 
@@ -22,13 +22,13 @@ public enum WeightUnit implements IMeasurable {
         return conversionFactor;
     }
 
-    // Converts the value into grams
+    // Converts the volume into litres
     @Override
     public double convertToBaseUnit(double value) {
         return value * conversionFactor;
     }
 
-    // Converts grams into the current unit
+    // Converts litres into the current unit
     @Override
     public double convertFromBaseUnit(double baseValue) {
         return baseValue / conversionFactor;
@@ -41,10 +41,11 @@ public enum WeightUnit implements IMeasurable {
     }
 
     // uc15: n-tier architecture refactoring
-    // Retrieves a weight unit using its name
+    // Retrieves a volume unit using its name
     @Override
     public IMeasurable getUnitInstance(String unitName) {
-        return WeightUnit.valueOf(unitName.toUpperCase());
+        return VolumeUnit.valueOf(unitName.toUpperCase());
     }
 
 }
+

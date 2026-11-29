@@ -1,5 +1,9 @@
-package com.bridgelabz;
+package com.app.quantitymeasurement.service;
 
+
+import com.app.quantitymeasurement.entity.QuantityDTO;
+import com.app.quantitymeasurement.entity.QuantityMeasurementEntity;
+import java.util.List;
 // uc15: n-tier architecture refactoring
 
 public interface IQuantityMeasurementService {
@@ -33,4 +37,16 @@ public interface IQuantityMeasurementService {
     // Divides two quantities and returns a dimensionless result
     double divide(QuantityDTO thisQuantityDTO,
                   QuantityDTO thatQuantityDTO);
+
+    // Returns persisted operation history
+    List<QuantityMeasurementEntity> getAllMeasurements();
+
+    // Returns history filtered by operation or measurement category
+    List<QuantityMeasurementEntity> getMeasurementsByOperation(String operation);
+    List<QuantityMeasurementEntity> getMeasurementsByType(String measurementType);
+
+    // Returns history count and supports repository cleanup
+    long getTotalCount();
+    void deleteAllMeasurements();
+    String getPoolStatistics();
 }

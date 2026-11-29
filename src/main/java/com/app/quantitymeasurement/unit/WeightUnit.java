@@ -1,17 +1,19 @@
-package com.bridgelabz;
+package com.app.quantitymeasurement.unit;
+
 
 // uc10: generic quantity class with unit interface
-public enum LengthUnit implements IMeasurable {
+public enum WeightUnit implements IMeasurable {
 
-    FEET(12.0),
-    INCHES(1.0),
-    YARDS(36.0),
-    CENTIMETERS(0.393701);
+    MILLIGRAM(0.001),
+    GRAM(1.0),
+    KILOGRAM(1000.0),
+    POUND(453.592),
+    TONNE(1000000.0);
 
     private final double conversionFactor;
 
-    // Initializes the conversion factor relative to inches
-    LengthUnit(double conversionFactor) {
+    // Initializes the conversion factor relative to grams
+    WeightUnit(double conversionFactor) {
         this.conversionFactor = conversionFactor;
     }
 
@@ -21,13 +23,13 @@ public enum LengthUnit implements IMeasurable {
         return conversionFactor;
     }
 
-    // Converts the value into inches
+    // Converts the value into grams
     @Override
     public double convertToBaseUnit(double value) {
         return value * conversionFactor;
     }
 
-    // Converts inches into the current unit
+    // Converts grams into the current unit
     @Override
     public double convertFromBaseUnit(double baseValue) {
         return baseValue / conversionFactor;
@@ -40,10 +42,10 @@ public enum LengthUnit implements IMeasurable {
     }
 
     // uc15: n-tier architecture refactoring
-    // Retrieves a length unit using its name
+    // Retrieves a weight unit using its name
     @Override
     public IMeasurable getUnitInstance(String unitName) {
-        return LengthUnit.valueOf(unitName.toUpperCase());
+        return WeightUnit.valueOf(unitName.toUpperCase());
     }
 
 }

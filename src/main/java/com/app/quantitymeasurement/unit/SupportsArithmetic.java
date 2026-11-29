@@ -1,5 +1,6 @@
 
-package com.bridgelabz;
+package com.app.quantitymeasurement.unit;
+
 
 // uc14: temperature measurement with selective arithmetic support and IMeasurable refactoring
 

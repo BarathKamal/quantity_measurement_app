@@ -1,5 +1,8 @@
-package com.bridgelabz;
+package com.app.quantitymeasurement.controller;
 
+
+import com.app.quantitymeasurement.entity.QuantityDTO;
+import com.app.quantitymeasurement.service.IQuantityMeasurementService;
 // uc15: n-tier architecture refactoring
 
 public class QuantityMeasurementController {

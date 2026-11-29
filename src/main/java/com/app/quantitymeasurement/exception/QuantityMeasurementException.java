@@ -1,5 +1,6 @@
 
-package com.bridgelabz;
+package com.app.quantitymeasurement.exception;
+
 
 // uc15: n-tier architecture refactoring
 

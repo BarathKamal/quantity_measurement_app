@@ -1,17 +1,18 @@
-package com.bridgelabz;
+package com.app.quantitymeasurement.unit;
 
-// uc11: volume measurement equality, conversion, and addition
 
-public enum VolumeUnit implements IMeasurable {
+// uc10: generic quantity class with unit interface
+public enum LengthUnit implements IMeasurable {
 
-    LITRE(1.0),
-    MILLILITRE(0.001),
-    GALLON(3.78541);
+    FEET(12.0),
+    INCHES(1.0),
+    YARDS(36.0),
+    CENTIMETERS(0.393701);
 
     private final double conversionFactor;
 
-    // Initializes the conversion factor relative to litres
-    VolumeUnit(double conversionFactor) {
+    // Initializes the conversion factor relative to inches
+    LengthUnit(double conversionFactor) {
         this.conversionFactor = conversionFactor;
     }
 
@@ -21,13 +22,13 @@ public enum VolumeUnit implements IMeasurable {
         return conversionFactor;
     }
 
-    // Converts the volume into litres
+    // Converts the value into inches
     @Override
     public double convertToBaseUnit(double value) {
         return value * conversionFactor;
     }
 
-    // Converts litres into the current unit
+    // Converts inches into the current unit
     @Override
     public double convertFromBaseUnit(double baseValue) {
         return baseValue / conversionFactor;
@@ -40,11 +41,10 @@ public enum VolumeUnit implements IMeasurable {
     }
 
     // uc15: n-tier architecture refactoring
-    // Retrieves a volume unit using its name
+    // Retrieves a length unit using its name
     @Override
     public IMeasurable getUnitInstance(String unitName) {
-        return VolumeUnit.valueOf(unitName.toUpperCase());
+        return LengthUnit.valueOf(unitName.toUpperCase());
     }
 
 }
-

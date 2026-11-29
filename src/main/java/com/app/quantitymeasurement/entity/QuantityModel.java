@@ -1,6 +1,8 @@
 
-package com.bridgelabz;
+package com.app.quantitymeasurement.entity;
 
+
+import com.app.quantitymeasurement.unit.IMeasurable;
 // uc15: n-tier architecture refactoring
 
 public class QuantityModel<U extends IMeasurable> {

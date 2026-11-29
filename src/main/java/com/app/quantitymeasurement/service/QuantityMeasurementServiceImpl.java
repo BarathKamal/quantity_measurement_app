@@ -1,7 +1,18 @@
 
-package com.bridgelabz;
+package com.app.quantitymeasurement.service;
 
-import java.util.function.DoubleBinaryOperator;
+
+import com.app.quantitymeasurement.entity.QuantityDTO;
+import com.app.quantitymeasurement.entity.QuantityMeasurementEntity;
+import com.app.quantitymeasurement.entity.QuantityModel;
+import com.app.quantitymeasurement.quantity.Quantity;
+import com.app.quantitymeasurement.repository.IQuantityMeasurementRepository;
+import com.app.quantitymeasurement.unit.IMeasurable;
+import com.app.quantitymeasurement.unit.LengthUnit;
+import com.app.quantitymeasurement.unit.TemperatureUnit;
+import com.app.quantitymeasurement.unit.VolumeUnit;
+import com.app.quantitymeasurement.unit.WeightUnit;
+import java.util.List;
 
 // uc15: n-tier architecture refactoring
 
@@ -14,6 +25,38 @@ public class QuantityMeasurementServiceImpl
     public QuantityMeasurementServiceImpl(
             IQuantityMeasurementRepository repository) {
         this.repository = repository;
+    }
+
+    @Override
+    public List<QuantityMeasurementEntity> getAllMeasurements() {
+        return repository.getAllMeasurements();
+    }
+
+    @Override
+    public List<QuantityMeasurementEntity> getMeasurementsByOperation(
+            String operation) {
+        return repository.findByOperation(operation);
+    }
+
+    @Override
+    public List<QuantityMeasurementEntity> getMeasurementsByType(
+            String measurementType) {
+        return repository.findByMeasurementType(measurementType);
+    }
+
+    @Override
+    public long getTotalCount() {
+        return repository.getTotalCount();
+    }
+
+    @Override
+    public void deleteAllMeasurements() {
+        repository.deleteAll();
+    }
+
+    @Override
+    public String getPoolStatistics() {
+        return repository.getPoolStatistics();
     }
 
 
