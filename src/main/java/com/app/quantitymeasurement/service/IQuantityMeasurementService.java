@@ -1,52 +1,23 @@
 package com.app.quantitymeasurement.service;
 
-
-import com.app.quantitymeasurement.entity.QuantityDTO;
-import com.app.quantitymeasurement.entity.QuantityMeasurementEntity;
+import com.app.quantitymeasurement.entity.QuantityInputDTO;
+import com.app.quantitymeasurement.entity.QuantityMeasurementDTO;
 import java.util.List;
-// uc15: n-tier architecture refactoring
 
+// uc17: Spring service contract for quantity operations and REST history
 public interface IQuantityMeasurementService {
 
-    // Compares two quantities
-    boolean compare(QuantityDTO thisQuantityDTO,
-                    QuantityDTO thatQuantityDTO);
+    QuantityMeasurementDTO compare(QuantityInputDTO input);
+    QuantityMeasurementDTO convert(QuantityInputDTO input);
+    QuantityMeasurementDTO add(QuantityInputDTO input);
+    QuantityMeasurementDTO subtract(QuantityInputDTO input);
+    QuantityMeasurementDTO divide(QuantityInputDTO input);
 
-    // Converts a quantity into another unit
-    QuantityDTO convert(QuantityDTO thisQuantityDTO,
-                        QuantityDTO thatQuantityDTO);
-
-    // Adds two quantities using the first quantity's unit
-    QuantityDTO add(QuantityDTO thisQuantityDTO,
-                    QuantityDTO thatQuantityDTO);
-
-    // Adds two quantities using the specified target unit
-    QuantityDTO add(QuantityDTO thisQuantityDTO,
-                    QuantityDTO thatQuantityDTO,
-                    QuantityDTO targetUnitDTO);
-
-    // Subtracts two quantities using the first quantity's unit
-    QuantityDTO subtract(QuantityDTO thisQuantityDTO,
-                         QuantityDTO thatQuantityDTO);
-
-    // Subtracts two quantities using the specified target unit
-    QuantityDTO subtract(QuantityDTO thisQuantityDTO,
-                         QuantityDTO thatQuantityDTO,
-                         QuantityDTO targetUnitDTO);
-
-    // Divides two quantities and returns a dimensionless result
-    double divide(QuantityDTO thisQuantityDTO,
-                  QuantityDTO thatQuantityDTO);
-
-    // Returns persisted operation history
-    List<QuantityMeasurementEntity> getAllMeasurements();
-
-    // Returns history filtered by operation or measurement category
-    List<QuantityMeasurementEntity> getMeasurementsByOperation(String operation);
-    List<QuantityMeasurementEntity> getMeasurementsByType(String measurementType);
-
-    // Returns history count and supports repository cleanup
+    List<QuantityMeasurementDTO> getAllMeasurements();
+    List<QuantityMeasurementDTO> getMeasurementsByOperation(String operation);
+    List<QuantityMeasurementDTO> getMeasurementsByType(String measurementType);
+    List<QuantityMeasurementDTO> getErrorHistory();
     long getTotalCount();
+    long getCountByOperation(String operation);
     void deleteAllMeasurements();
-    String getPoolStatistics();
 }

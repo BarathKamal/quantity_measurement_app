@@ -5,7 +5,10 @@ import com.app.quantitymeasurement.unit.LengthUnit;
 import com.app.quantitymeasurement.unit.TemperatureUnit;
 import com.app.quantitymeasurement.unit.VolumeUnit;
 import com.app.quantitymeasurement.unit.WeightUnit;
+import jakarta.validation.constraints.NotBlank;
+import jakarta.validation.constraints.NotNull;
 // uc15: n-tier architecture refactoring
+// uc17: validates unit and value fields received through REST requests
 
 public class QuantityDTO {
 
@@ -83,9 +86,15 @@ public class QuantityDTO {
         }
     }
 
-    public double value;
+    @NotNull(message = "value is required")
+    public Double value;
+    @NotBlank(message = "unit is required")
     public String unit;
+    @NotBlank(message = "measurementType is required")
     public String measurementType;
+
+    public QuantityDTO() {
+    }
 
     // Initializes DTO using a measurable unit
     public QuantityDTO(double value, IMeasurableUnit unit) {
@@ -103,17 +112,25 @@ public class QuantityDTO {
 
     // Returns the measurement value
     public double getValue() {
-        return value;
+        return value == null ? 0.0 : value;
     }
+
+    public void setValue(Double value) { this.value = value; }
 
     // Returns the unit name
     public String getUnit() {
         return unit;
     }
 
+    public void setUnit(String unit) { this.unit = unit; }
+
     // Returns the measurement type
     public String getMeasurementType() {
         return measurementType;
+    }
+
+    public void setMeasurementType(String measurementType) {
+        this.measurementType = measurementType;
     }
 
     // Returns the DTO details
