@@ -63,3 +63,11 @@ Extend the Quantity Measurement App to support Celsius, Fahrenheit, and Kelvin c
 #### Use Case 15: N-Tier Architecture Refactoring
 
 Refactor the Quantity Measurement Application into a four-tier architecture by separating application, controller, service, and entity/model responsibilities.
+
+#### Use Case 16: JDBC Database Integration
+
+Persist quantity measurements and operation history in an H2 database using JDBC and HikariCP connection pooling. Keep the in-memory cache repository available as an alternative store, selected through application configuration.
+
+#### Use Case 17: Spring Framework Integration, REST Services, and JPA
+
+Expose quantity comparison, conversion, arithmetic, history, and count operations through versioned REST endpoints. Use Spring Boot, Spring Data JPA, request validation, structured API errors, and H2/MySQL database profiles.
