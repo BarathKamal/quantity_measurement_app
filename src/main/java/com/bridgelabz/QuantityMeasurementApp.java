@@ -1,5 +1,8 @@
 package com.bridgelabz;
 
+/** Demonstrates equality comparisons between length measurements.
+ * Provides a console entry point for the UC3 quantity example.
+ */
 public class QuantityMeasurementApp {
 
     // uc3: generic quantity class for dry principle
