@@ -2,6 +2,9 @@ package com.bridgelabz;
 
 // uc9: weight measurement equality, conversion, and addition
 
+/** Defines weight units and their conversion factors.
+ * Provides conversion to and from kilograms as the base unit.
+ */
 public enum WeightUnit {
 
     KILOGRAM(1.0),

@@ -1,5 +1,8 @@
 package com.bridgelabz;
 
+/** Demonstrates length and weight comparison, conversion, and addition.
+ * Provides console examples for the quantity measurement use case.
+ */
 public class QuantityMeasurementApp {
 
     // uc3: generic quantity class for dry principle

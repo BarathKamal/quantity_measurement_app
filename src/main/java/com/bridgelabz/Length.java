@@ -3,6 +3,9 @@ package com.bridgelabz;
 
 // uc3: generic quantity class for dry principle
 
+/** Represents a length measurement with conversion and addition operations.
+ * Uses the standalone length units to compare and combine measurements.
+ */
 public class Length {
 
     // uc4: extended unit support

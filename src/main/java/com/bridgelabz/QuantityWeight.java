@@ -2,6 +2,9 @@ package com.bridgelabz;
 
 // uc9: weight measurement equality, conversion, and addition
 
+/** Represents a weight measurement with equality, conversion, and addition.
+ * Converts values through kilograms and supports selected result units.
+ */
 public class QuantityWeight {
 
     private final double value;
