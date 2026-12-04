@@ -6,6 +6,9 @@ import java.io.InputStream;
 import java.util.Properties;
 
 // uc16: centralizes repository and JDBC configuration with runtime overrides
+/** Loads database and repository settings from properties and environment.
+ * Provides typed accessors with explicit fallback values.
+ */
 public final class ApplicationConfig {
 
     private final Properties properties = new Properties();

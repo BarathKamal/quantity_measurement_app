@@ -2,6 +2,9 @@ package com.app.quantitymeasurement.unit;
 
 
 // uc10: generic quantity class with unit interface
+/** Defines unit conversion, arithmetic capability, and lookup operations.
+ * Implementations provide measurement-category-specific behavior.
+ */
 public interface IMeasurable {
 
     // Returns the conversion factor relative to the base unit

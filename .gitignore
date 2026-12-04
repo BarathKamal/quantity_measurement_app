@@ -35,6 +35,9 @@ bin/
 out/
 
 *.ser
+target/
+quantity_measurement_repo.ser
+quantitymeasurementdb.mv.db
 *.mv.db
 *.trace.db
 *.lock.db

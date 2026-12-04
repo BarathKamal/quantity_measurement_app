@@ -8,6 +8,9 @@ import java.util.Objects;
 
 // uc15: n-tier architecture refactoring
 
+/** Stores measurement operands, operation results, and persistence metadata.
+ * Represents database rows for quantity measurement history.
+ */
 public class QuantityMeasurementEntity implements Serializable {
 
     private static final long serialVersionUID = 1L;

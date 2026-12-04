@@ -5,6 +5,9 @@ import com.app.quantitymeasurement.entity.QuantityDTO;
 import com.app.quantitymeasurement.service.IQuantityMeasurementService;
 // uc15: n-tier architecture refactoring
 
+/** Handles quantity requests and delegates work to the service layer.
+ * Exposes measurement operations to the application entry point.
+ */
 public class QuantityMeasurementController {
 
     private final IQuantityMeasurementService quantityMeasurementService;

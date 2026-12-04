@@ -6,6 +6,9 @@ import java.util.function.Function;
 
 // uc14: temperature measurement with selective arithmetic support and IMeasurable refactoring
 
+/** Defines Celsius, Fahrenheit, and Kelvin conversions.
+ * Supports conversion while rejecting arithmetic operations.
+ */
 public enum TemperatureUnit implements IMeasurable {
 
     CELSIUS(value -> value),

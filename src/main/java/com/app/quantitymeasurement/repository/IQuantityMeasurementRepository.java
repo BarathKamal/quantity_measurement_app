@@ -6,6 +6,9 @@ import java.util.List;
 
 // uc15: n-tier architecture refactoring
 
+/** Defines storage and query operations for measurement history.
+ * Implementations may use memory, serialization, or a database.
+ */
 public interface IQuantityMeasurementRepository {
 
     // Saves a measurement entity

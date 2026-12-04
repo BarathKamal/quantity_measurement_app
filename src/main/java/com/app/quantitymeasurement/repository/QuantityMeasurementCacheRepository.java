@@ -6,6 +6,9 @@ import java.util.concurrent.CopyOnWriteArrayList;
 import java.util.stream.Collectors;
 
 // uc16: in-memory repository retained as a selectable storage implementation
+/** Stores measurement history in a thread-safe in-memory repository.
+ * Implements the common history queries without database access.
+ */
 public class QuantityMeasurementCacheRepository
         implements IQuantityMeasurementRepository {
 

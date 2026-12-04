@@ -6,6 +6,9 @@ import com.app.quantitymeasurement.entity.QuantityMeasurementEntity;
 import java.util.List;
 // uc15: n-tier architecture refactoring
 
+/** Defines measurement operations used by the application service layer.
+ * Includes comparison, conversion, arithmetic, and history queries.
+ */
 public interface IQuantityMeasurementService {
 
     // Compares two quantities

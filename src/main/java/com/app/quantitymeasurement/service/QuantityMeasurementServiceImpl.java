@@ -16,6 +16,9 @@ import java.util.List;
 
 // uc15: n-tier architecture refactoring
 
+/** Implements measurement operations and records them in a repository.
+ * Converts between request DTOs and unit-aware quantity models.
+ */
 public class QuantityMeasurementServiceImpl
         implements IQuantityMeasurementService {
 

@@ -5,6 +5,9 @@ package com.app.quantitymeasurement.entity;
 import com.app.quantitymeasurement.unit.IMeasurable;
 // uc15: n-tier architecture refactoring
 
+/** Represents a quantity paired with its measurable unit in the domain layer.
+ * Provides generic base-unit conversion and arithmetic behavior.
+ */
 public class QuantityModel<U extends IMeasurable> {
 
     public double value;

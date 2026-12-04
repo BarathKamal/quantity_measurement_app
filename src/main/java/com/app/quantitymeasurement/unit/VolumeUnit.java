@@ -3,6 +3,9 @@ package com.app.quantitymeasurement.unit;
 
 // uc11: volume measurement equality, conversion, and addition
 
+/** Defines volume unit conversions for generic quantities.
+ * Uses litres as the base unit for volume calculations.
+ */
 public enum VolumeUnit implements IMeasurable {
 
     LITRE(1.0),

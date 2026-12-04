@@ -7,6 +7,9 @@ import com.app.quantitymeasurement.unit.VolumeUnit;
 import com.app.quantitymeasurement.unit.WeightUnit;
 // uc15: n-tier architecture refactoring
 
+/** Transfers quantity values, unit labels, and measurement categories.
+ * Supports construction from units or string-based request data.
+ */
 public class QuantityDTO {
 
     // Represents measurable units in the DTO layer

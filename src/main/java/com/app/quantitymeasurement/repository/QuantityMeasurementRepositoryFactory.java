@@ -6,6 +6,9 @@ import java.util.Locale;
 import java.util.logging.Logger;
 
 // uc16: selects the configured repository without coupling the service to storage
+/** Creates a repository implementation from application configuration.
+ * Selects database or cache storage for measurement history.
+ */
 public final class QuantityMeasurementRepositoryFactory {
 
     private static final Logger LOGGER = Logger.getLogger(

@@ -2,6 +2,9 @@ package com.app.quantitymeasurement.unit;
 
 
 // uc10: generic quantity class with unit interface
+/** Defines weight unit conversions for generic quantities.
+ * Uses grams as the base unit for weight calculations.
+ */
 public enum WeightUnit implements IMeasurable {
 
     MILLIGRAM(0.001),

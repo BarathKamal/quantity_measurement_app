@@ -23,6 +23,9 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 
 // uc16: persists and queries measurement history with JDBC and HikariCP
+/** Persists measurement history in H2 through JDBC and HikariCP.
+ * Supports queries, transactional saves, and explicit resource cleanup.
+ */
 public class QuantityMeasurementDatabaseRepository
         implements IQuantityMeasurementRepository {
 

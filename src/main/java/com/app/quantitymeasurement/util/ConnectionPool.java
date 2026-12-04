@@ -8,6 +8,9 @@ import java.sql.Connection;
 import java.sql.SQLException;
 
 // uc16: provides pooled JDBC connections and pool monitoring
+/** Manages pooled JDBC connections and exposes pool statistics.
+ * Uses configured HikariCP settings and closes resources explicitly.
+ */
 public final class ConnectionPool implements AutoCloseable {
 
     private final HikariDataSource dataSource;

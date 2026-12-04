@@ -13,6 +13,9 @@ import java.util.logging.Logger;
 
 // uc16: application composition and repository selection
 
+/** Boots the configured quantity measurement application layers.
+ * Demonstrates comparison, conversion, arithmetic, and persistence.
+ */
 public class QuantityMeasurementApp {
 
     private static QuantityMeasurementApp instance;

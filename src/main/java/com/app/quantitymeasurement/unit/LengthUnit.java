@@ -2,6 +2,9 @@ package com.app.quantitymeasurement.unit;
 
 
 // uc10: generic quantity class with unit interface
+/** Defines length units and conversion behavior for generic quantities.
+ * Uses inches as the base unit for length calculations.
+ */
 public enum LengthUnit implements IMeasurable {
 
     FEET(12.0),
