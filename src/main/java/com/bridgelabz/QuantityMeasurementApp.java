@@ -1,5 +1,8 @@
 package com.bridgelabz;
 
+/** Demonstrates addition of length measurements in different units.
+ * Prints sample sums while preserving the first measurement's unit.
+ */
 public class QuantityMeasurementApp {
 
     // uc3: generic quantity class for dry principle

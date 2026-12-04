@@ -3,6 +3,9 @@ package com.bridgelabz;
 
 // uc3: generic quantity class for dry principle
 
+/** Represents a length measurement and supports unit conversion and addition.
+ * Performs arithmetic in inches and returns sums in the first operand's unit.
+ */
 public class Length {
 
     // uc4: extended unit support
