@@ -13,6 +13,9 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 // uc17: maps validation and application failures to consistent HTTP responses
+/** Defines the GlobalExceptionHandler quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 @RestControllerAdvice
 public class GlobalExceptionHandler {
 

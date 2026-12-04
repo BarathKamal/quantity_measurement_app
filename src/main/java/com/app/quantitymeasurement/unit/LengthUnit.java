@@ -2,6 +2,9 @@ package com.app.quantitymeasurement.unit;
 
 
 // uc10: generic quantity class with unit interface
+/** Defines the LengthUnit quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 public enum LengthUnit implements IMeasurable {
 
     FEET(12.0),

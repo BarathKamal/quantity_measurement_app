@@ -12,6 +12,9 @@ import jakarta.persistence.Table;
 import java.time.LocalDateTime;
 
 // uc17: JPA mapping for persisted quantity measurement operations
+/** Defines the QuantityMeasurementEntity quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 @Entity
 @Table(name = "quantity_measurement_entity", indexes = {
         @Index(name = "idx_operation", columnList = "operation"),

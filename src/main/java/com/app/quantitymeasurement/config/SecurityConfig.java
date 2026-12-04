@@ -7,6 +7,9 @@ import org.springframework.security.config.annotation.web.configurers.AbstractHt
 import org.springframework.security.web.SecurityFilterChain;
 
 // uc17: keeps local API exploration open while leaving a Spring Security chain ready
+/** Defines the SecurityConfig quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 @Configuration
 public class SecurityConfig {
 

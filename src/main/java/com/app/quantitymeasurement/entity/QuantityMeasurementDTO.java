@@ -4,6 +4,9 @@ import java.time.LocalDateTime;
 import java.util.Locale;
 
 // uc17: stable API representation of an operation and its result
+/** Defines the QuantityMeasurementDTO quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 public class QuantityMeasurementDTO {
 
     private Long id;

@@ -22,6 +22,9 @@ import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
 // uc17: quantity rules remain in the service while Spring Data handles storage
+/** Applies quantity rules and records operation history.
+ * Provides the implementation and public behavior for this source file.
+ */
 @Service
 public class QuantityMeasurementServiceImpl
         implements IQuantityMeasurementService {

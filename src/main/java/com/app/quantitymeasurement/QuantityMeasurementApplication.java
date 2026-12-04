@@ -6,6 +6,9 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 // uc17: Spring Boot entry point for the quantity measurement REST service
+/** Starts the Spring Boot quantity measurement application.
+ * Provides the implementation and public behavior for this source file.
+ */
 @SpringBootApplication
 @OpenAPIDefinition(info = @Info(
         title = "Quantity Measurement API",

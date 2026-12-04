@@ -10,6 +10,9 @@ import jakarta.validation.constraints.NotNull;
 // uc15: n-tier architecture refactoring
 // uc17: validates unit and value fields received through REST requests
 
+/** Defines the QuantityDTO quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 public class QuantityDTO {
 
     // Represents measurable units in the DTO layer

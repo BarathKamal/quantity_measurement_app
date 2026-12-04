@@ -2,6 +2,9 @@ package com.app.quantitymeasurement.unit;
 
 
 // uc10: generic quantity class with unit interface
+/** Defines the WeightUnit quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 public enum WeightUnit implements IMeasurable {
 
     MILLIGRAM(0.001),

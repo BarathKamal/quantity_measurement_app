@@ -4,6 +4,9 @@ package com.app.quantitymeasurement.exception;
 
 // uc15: n-tier architecture refactoring
 
+/** Defines the QuantityMeasurementException quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 public class QuantityMeasurementException extends RuntimeException {
 
     // Initializes an exception with an error message

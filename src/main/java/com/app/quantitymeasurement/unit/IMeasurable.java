@@ -2,6 +2,9 @@ package com.app.quantitymeasurement.unit;
 
 
 // uc10: generic quantity class with unit interface
+/** Defines the IMeasurable quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 public interface IMeasurable {
 
     // Returns the conversion factor relative to the base unit
@@ -41,4 +44,3 @@ public interface IMeasurable {
 
 
 }
-

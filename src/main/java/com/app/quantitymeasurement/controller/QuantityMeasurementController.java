@@ -18,6 +18,9 @@ import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
 // uc17: versioned REST endpoints for quantity operations and operation history
+/** Exposes quantity operations and history through REST endpoints.
+ * Provides the implementation and public behavior for this source file.
+ */
 @RestController
 @RequestMapping("/api/v1/quantities")
 @Tag(name = "Quantity Measurements",

@@ -39,3 +39,8 @@ out/
 *.trace.db
 *.lock.db
 /dump/
+
+# Quantity measurement local build and database files
+target/
+quantity_measurement_repo.ser
+quantitymeasurementdb.mv.db

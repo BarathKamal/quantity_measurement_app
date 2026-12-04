@@ -6,6 +6,9 @@ import java.util.function.Function;
 
 // uc14: temperature measurement with selective arithmetic support and IMeasurable refactoring
 
+/** Defines the TemperatureUnit quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 public enum TemperatureUnit implements IMeasurable {
 
     CELSIUS(value -> value),

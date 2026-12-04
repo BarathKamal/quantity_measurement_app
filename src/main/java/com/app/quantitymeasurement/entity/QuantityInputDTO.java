@@ -4,6 +4,9 @@ import jakarta.validation.Valid;
 import jakarta.validation.constraints.NotNull;
 
 // uc17: validated request payload for a quantity operation
+/** Defines the QuantityInputDTO quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 public class QuantityInputDTO {
 
     @NotNull(message = "thisQuantityDTO is required")

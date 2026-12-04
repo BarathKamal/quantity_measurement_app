@@ -5,6 +5,9 @@ package com.app.quantitymeasurement.entity;
 import com.app.quantitymeasurement.unit.IMeasurable;
 // uc15: n-tier architecture refactoring
 
+/** Defines the QuantityModel quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 public class QuantityModel<U extends IMeasurable> {
 
     public double value;

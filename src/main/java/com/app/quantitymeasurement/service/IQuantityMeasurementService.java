@@ -5,6 +5,9 @@ import com.app.quantitymeasurement.entity.QuantityMeasurementDTO;
 import java.util.List;
 
 // uc17: Spring service contract for quantity operations and REST history
+/** Defines the IQuantityMeasurementService quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 public interface IQuantityMeasurementService {
 
     QuantityMeasurementDTO compare(QuantityInputDTO input);

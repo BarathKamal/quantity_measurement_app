@@ -3,6 +3,9 @@ package com.app.quantitymeasurement.unit;
 
 // uc11: volume measurement equality, conversion, and addition
 
+/** Defines the VolumeUnit quantity measurement component.
+ * Provides the implementation and public behavior for this source file.
+ */
 public enum VolumeUnit implements IMeasurable {
 
     LITRE(1.0),
@@ -48,4 +51,3 @@ public enum VolumeUnit implements IMeasurable {
     }
 
 }
-
