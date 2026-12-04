@@ -2,6 +2,9 @@ package com.bridgelabz;
 
 // uc15: n-tier architecture refactoring
 
+/** Defines quantity measurement operations used by the application layer.
+ * Exposes comparison, conversion, arithmetic, and target-unit overloads.
+ */
 public interface IQuantityMeasurementService {
 
     // Compares two quantities

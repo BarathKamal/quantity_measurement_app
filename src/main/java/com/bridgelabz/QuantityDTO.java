@@ -2,6 +2,9 @@ package com.bridgelabz;
 
 // uc15: n-tier architecture refactoring
 
+/** Transfers quantity values, unit names, and measurement categories.
+ * Provides unit enums and string-based constructors for service requests.
+ */
 public class QuantityDTO {
 
     // Represents measurable units in the DTO layer

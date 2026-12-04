@@ -3,6 +3,9 @@ package com.bridgelabz;
 
 // uc15: n-tier architecture refactoring
 
+/** Represents a quantity and its measurable unit in the domain layer.
+ * Provides value and unit accessors for service operations.
+ */
 public class QuantityModel<U extends IMeasurable> {
 
     public double value;

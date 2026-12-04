@@ -1,5 +1,8 @@
 ### IntelliJ IDEA ###
 out/
+target/
+quantity_measurement_repo.ser
+quantitymeasurementdb.mv.db
 !**/src/main/**/out/
 !**/src/test/**/out/
 .kotlin

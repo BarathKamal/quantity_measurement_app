@@ -4,6 +4,9 @@ import java.util.function.DoubleBinaryOperator;
 
 // uc10: generic quantity class with unit interface
 
+/** Represents a quantity with a measurable unit and arithmetic operations.
+ * Converts values through base units before comparison or calculation.
+ */
 public class Quantity<U extends IMeasurable> {
 
     private final double value;

@@ -5,6 +5,9 @@ import java.util.function.Function;
 
 // uc14: temperature measurement with selective arithmetic support and IMeasurable refactoring
 
+/** Defines temperature scales and their conversion behavior.
+ * Temperature units provide conversions but reject arithmetic.
+ */
 public enum TemperatureUnit implements IMeasurable {
 
     CELSIUS(value -> value),

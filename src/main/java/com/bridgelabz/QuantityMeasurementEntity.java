@@ -5,6 +5,9 @@ import java.util.Objects;
 
 // uc15: n-tier architecture refactoring
 
+/** Records operands, operation results, and errors for a measurement request.
+ * Implements serialization and value-based equality for repository storage.
+ */
 public class QuantityMeasurementEntity implements Serializable {
 
     private static final long serialVersionUID = 1L;

@@ -5,6 +5,9 @@ import java.util.function.DoubleBinaryOperator;
 
 // uc15: n-tier architecture refactoring
 
+/** Implements quantity operations and records them through a repository.
+ * Converts between DTOs and unit-aware quantity models.
+ */
 public class QuantityMeasurementServiceImpl
         implements IQuantityMeasurementService {
 

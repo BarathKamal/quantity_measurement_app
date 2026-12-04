@@ -1,6 +1,9 @@
 package com.bridgelabz;
 
 // uc10: generic quantity class with unit interface
+/** Defines length units that support generic measurement conversion.
+ * Uses inches as the base unit and resolves units by name.
+ */
 public enum LengthUnit implements IMeasurable {
 
     FEET(12.0),

@@ -2,6 +2,9 @@ package com.bridgelabz;
 
 // uc11: volume measurement equality, conversion, and addition
 
+/** Defines volume units that support generic quantity operations.
+ * Uses litres as the base unit and resolves units by name.
+ */
 public enum VolumeUnit implements IMeasurable {
 
     LITRE(1.0),

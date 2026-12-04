@@ -2,6 +2,9 @@ package com.bridgelabz;
 
 // uc15: n-tier architecture refactoring
 
+/** Wires the repository, service, and controller layers for the application.
+ * Provides a singleton entry point for quantity measurement operations.
+ */
 public class QuantityMeasurementApp {
 
     private static QuantityMeasurementApp instance;

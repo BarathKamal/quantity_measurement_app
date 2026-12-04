@@ -1,6 +1,9 @@
 package com.bridgelabz;
 
 // uc10: generic quantity class with unit interface
+/** Defines conversion operations required of a measurable unit.
+ * Implementations provide unit names and category-specific conversions.
+ */
 public interface IMeasurable {
 
     // Returns the conversion factor relative to the base unit

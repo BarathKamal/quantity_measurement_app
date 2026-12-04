@@ -2,6 +2,9 @@ package com.bridgelabz;
 
 // uc15: n-tier architecture refactoring
 
+/** Forwards quantity requests from the application to the service layer.
+ * Exposes comparison, conversion, and arithmetic operations.
+ */
 public class QuantityMeasurementController {
 
     private final IQuantityMeasurementService quantityMeasurementService;

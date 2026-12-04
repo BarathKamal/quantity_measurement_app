@@ -7,6 +7,9 @@ import java.util.List;
 
 // uc15: n-tier architecture refactoring
 
+/** Stores measurement entities in memory and persists them to a file.
+ * Exposes saved data through repository snapshots.
+ */
 public class QuantityMeasurementCacheRepository
         implements IQuantityMeasurementRepository {
 

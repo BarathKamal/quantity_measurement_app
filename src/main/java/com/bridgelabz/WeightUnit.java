@@ -1,6 +1,9 @@
 package com.bridgelabz;
 
 // uc10: generic quantity class with unit interface
+/** Defines weight units that support generic quantity operations.
+ * Uses grams as the base unit and resolves units by name.
+ */
 public enum WeightUnit implements IMeasurable {
 
     MILLIGRAM(0.001),
