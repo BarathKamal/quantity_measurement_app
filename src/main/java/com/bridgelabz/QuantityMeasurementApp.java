@@ -1,5 +1,8 @@
 package com.bridgelabz;
 
+/** Demonstrates length addition with explicitly selected result units.
+ * Prints sample sums in feet, inches, yards, and centimeters.
+ */
 public class QuantityMeasurementApp {
 
     // uc3: generic quantity class for dry principle
