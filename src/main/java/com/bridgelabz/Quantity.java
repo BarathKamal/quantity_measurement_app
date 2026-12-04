@@ -2,6 +2,9 @@ package com.bridgelabz;
 
 // uc10: generic quantity class with unit interface
 
+/** Represents a measurement whose unit implements IMeasurable.
+ * Supports equality, conversion, arithmetic, and category validation.
+ */
 public class Quantity<U extends IMeasurable> {
 
     private final double value;

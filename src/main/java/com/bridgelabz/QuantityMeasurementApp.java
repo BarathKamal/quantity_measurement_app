@@ -1,5 +1,8 @@
 package com.bridgelabz;
 
+/** Demonstrates generic quantity arithmetic across length, weight, and volume.
+ * Shows subtraction and division in addition to equality and conversion.
+ */
 public class QuantityMeasurementApp {
 
     // uc10: generic quantity class with unit interface
