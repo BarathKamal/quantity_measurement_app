@@ -32,3 +32,6 @@ bin/
 .idea/
 
 .out/
+target/
+quantity_measurement_repo.ser
+quantitymeasurementdb.mv.db

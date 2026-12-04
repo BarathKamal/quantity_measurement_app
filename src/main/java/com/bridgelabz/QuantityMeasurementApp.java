@@ -1,5 +1,8 @@
 package com.bridgelabz;
 
+/** Demonstrates equality comparisons across supported length units.
+ * Runs sample conversions and comparisons from the console entry point.
+ */
 public class QuantityMeasurementApp {
 
     // uc3: generic quantity class for dry principle
