@@ -1,5 +1,8 @@
 package com.bridgelabz;
 
+/** Demonstrates generic quantity operations for length, weight, and volume.
+ * Shows equality, conversion, and addition across measurable unit types.
+ */
 public class QuantityMeasurementApp {
 
     // uc10: generic quantity class with unit interface
