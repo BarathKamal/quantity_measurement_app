@@ -1,6 +1,9 @@
 package com.bridgelabz;
 
 // uc8: refactoring unit enum to standalone class
+/** Defines supported length units and their conversions relative to feet.
+ * Converts values to and from the shared base unit used by Length.
+ */
 public enum LengthUnit {
 
     FEET(1.0),

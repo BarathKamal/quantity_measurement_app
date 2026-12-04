@@ -1,5 +1,8 @@
 package com.bridgelabz;
 
+/** Demonstrates length comparison, conversion, and addition operations.
+ * Prints sample results using the standalone length unit enum.
+ */
 public class QuantityMeasurementApp {
 
     // uc3: generic quantity class for dry principle

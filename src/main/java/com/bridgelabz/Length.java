@@ -3,6 +3,9 @@ package com.bridgelabz;
 
 // uc3: generic quantity class for dry principle
 
+/** Represents a length value with conversion and addition operations.
+ * Delegates base-unit calculations to the standalone LengthUnit enum.
+ */
 public class Length {
 
     // uc4: extended unit support
