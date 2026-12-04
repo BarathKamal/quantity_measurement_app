@@ -1,5 +1,8 @@
 package com.bridgelabz;
 
+/** Demonstrates conversion between supported length measurement units.
+ * Provides console examples for static and instance conversion methods.
+ */
 public class QuantityMeasurementApp {
 
     // uc3: generic quantity class for dry principle

@@ -3,6 +3,9 @@ package com.bridgelabz;
 
 // uc3: generic quantity class for dry principle
 
+/** Represents a length value and supports conversion between length units.
+ * Stores measurements in their chosen units and converts through inches.
+ */
 public class Length {
 
     // uc4: extended unit support
