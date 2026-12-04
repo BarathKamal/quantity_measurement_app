@@ -1,5 +1,8 @@
 package com.bridgelabz;
 
+/** Demonstrates generic quantity operations, including temperature conversion.
+ * Shows that temperature units do not support arithmetic operations.
+ */
 public class QuantityMeasurementApp {
 
     // uc10: generic quantity class with unit interface
